@@ -8,9 +8,11 @@
 
 Each defined queue needs a purpose, without it Daedalus::Hermes cannot be instanced.
 
-`{
-queues   => {
-    testqueue  => { purpose => "test_queue" },
-    testqueue2 => { purpose => "other_test_queue" },
+```perl
+{
+    queues   => {
+        testqueue  => { purpose => "test_queue" },
+        testqueue2 => { purpose => "other_test_queue" },
+    }
 }
-}`
+```
