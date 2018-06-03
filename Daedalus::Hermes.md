@@ -7,6 +7,7 @@
 ## Queue Format
 
 Each defined queue needs a purpose, without it Daedalus::Hermes cannot be instanced.
+
 `{
 queues   => {
     testqueue  => { purpose => "test_queue" },
