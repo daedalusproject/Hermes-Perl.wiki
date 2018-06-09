@@ -13,3 +13,16 @@ Each defined queue needs a purpose and a channel, without them Daedalus::Hermes:
         testqueue2 => { purpose => "other_test_queue", channel => 2 },
     }
 }
+```
+## RabbitMQ maintenance
+
+**List queues**
+```bash
+# rabbitmqctl list_queues
+Timeout: 60.0 seconds ...
+Listing queues for vhost / ...
+test_queue	1
+test_work_queue	1
+test_queue_send_receive	0
+```
+
