@@ -18,7 +18,7 @@ Each defined queue needs a purpose and a channel, without them Daedalus::Hermes:
 
 **List queues**
 ```bash
-# rabbitmqctl list_queues
+rabbitmqctl list_queues
 Timeout: 60.0 seconds ...
 Listing queues for vhost / ...
 test_queue	1
@@ -26,3 +26,15 @@ test_work_queue	1
 test_queue_send_receive	0
 ```
 
+**Purgue queues**
+```bash
+rabbitmqctl purge_queue test_queue
+Purging queue 'test_queue' in vhost '/' ...
+```
+
+**Delete queues**
+```bash
+rabbitmqctl delete_queue test_queue
+Deleting queue 'test_queue' on vhost '/' ...
+Queue was successfully deleted with 0 messages
+```
